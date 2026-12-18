@@ -56,7 +56,7 @@
   gap: 15px;
 }
 
-.devider {
+.divider {
   display: inline-flex;
   width: 4px;
   height: 25px;
@@ -92,7 +92,7 @@
   padding-bottom: 20px;
 }
 
-.numbr {
+.number {
   font-family: "TTLakes-bold", sans-serif;
   font-size: 24px;
 }
