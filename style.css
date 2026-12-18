@@ -1,0 +1,102 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+@font-face {
+  font-family: "TTLakes-medium";
+  src: url(./fonts/TTLakes-Medium.ttf);
+  font-weight: 500;
+}
+
+.container {
+  max-width: 320px;
+  min-height: 100vh;
+  box-shadow: 16px 0 52px rgba(14, 24, 80, 0.2);
+  padding-right: 28px;
+}
+
+.iconsimg {
+  display: inline-flex;
+  align-items: center;
+  padding: 15px 0 15px 28px;
+  gap: 15px;
+  width: 100%;
+}
+
+.icons1 {
+  display: flex;
+  gap: 15px;
+}
+
+.icons2 {
+  margin-left: auto;
+}
+
+.options {
+  display: block;
+  list-style: none;
+  padding-top: 30px;
+  font-size: 16px;
+  font-family: "TTLakes-medium", sans-serif;
+}
+
+.options__list {
+  padding-bottom: 30px;
+  margin-left: 28px;
+  width: 100%;
+}
+
+.options__list--1 {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  padding-bottom: 30px;
+  gap: 15px;
+}
+
+.devider {
+  display: inline-flex;
+  width: 4px;
+  height: 25px;
+  background-color: #41f6d7;
+  border-radius: 0 4px 4px 0;
+  margin-right: 10px;
+}
+
+.options__list--1:hover,
+.options__list:hover {
+  color: #7e7e82;
+}
+
+.bottom-pic {
+  display: flex;
+  gap: 15px;
+  padding: 15px 0 20px 28px;
+}
+
+@font-face {
+  font-family: "TTLakes-bold";
+  src: url(./fonts/TTLakes-Bold.ttf);
+  font-weight: 700;
+}
+
+.info {
+  display: block;
+  padding: 15px 0 20px 28px;
+}
+.mail {
+  font-family: "TTLakes-medium", sans-serif;
+  font-size: 16px;
+  padding-bottom: 20px;
+}
+
+.numbr {
+  font-family: "TTLakes-bold", sans-serif;
+  font-size: 24px;
+}
+
+.language {
+  padding-left: 28px;
+}
