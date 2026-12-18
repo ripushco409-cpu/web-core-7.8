@@ -1,13 +1,23 @@
+@font-face {
+  font-family: "TTLakes-medium";
+  src: url(./fonts/TTLakes-Medium.ttf);
+  font-weight: 500;
+}
+
+@font-face {
+  font-family: "TTLakes-bold";
+  src: url(./fonts/TTLakes-Bold.ttf);
+  font-weight: 700;
+}
+
 * {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
 }
 
-@font-face {
-  font-family: "TTLakes-medium";
-  src: url(./fonts/TTLakes-Medium.ttf);
-  font-weight: 500;
+body {
+  font-family: "TTLakes-medium", sans-serif;
 }
 
 .container {
@@ -39,7 +49,6 @@
   list-style: none;
   padding-top: 30px;
   font-size: 16px;
-  font-family: "TTLakes-medium", sans-serif;
 }
 
 .options__list {
@@ -76,12 +85,6 @@
   padding: 15px 0 20px 28px;
 }
 
-@font-face {
-  font-family: "TTLakes-bold";
-  src: url(./fonts/TTLakes-Bold.ttf);
-  font-weight: 700;
-}
-
 .info {
   display: block;
   padding: 15px 0 20px 28px;
@@ -98,5 +101,12 @@
 }
 
 .language {
+  display: flex ;
   padding-left: 28px;
+  gap: 8px;
 }
+
+.language span:hover {
+  color: #7e7e82;
+}
+
